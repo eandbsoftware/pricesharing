@@ -1,1 +1,4 @@
-id;nom;prenom1;toto;cutugnio2;eros;ramazzotti
+id,nom,prenom
+1,toto,cutugnio
+2,eros,ramazzotti
+
